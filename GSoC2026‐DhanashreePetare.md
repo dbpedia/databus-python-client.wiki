@@ -48,12 +48,13 @@ All five milestones are complete, tested, and merged into the `gsoc-2026` branch
 
 All work for this project was merged into `dbpedia/databus-python-client`:
 
-- Format and Mapping Conversion Layer — [#62](https://github.com/dbpedia/databus-python-client/pull/62) [#63](https://github.com/dbpedia/databus-python-client/pull/63) [#66](https://github.com/dbpedia/databus-python-client/pull/63)
-- Structured Run Manifest System — [#67](https://github.com/dbpedia/databus-python-client/pull/67) 
-- Manifest Replay and Summary — [#81](https://github.com/dbpedia/databus-python-client/pull/81) 
-- Declarative Workflow Engine — [#84](https://github.com/dbpedia/databus-python-client/pull/84) 
-- Workflow-Manifest Integration and Example Workflows — [#85](https://github.com/dbpedia/databus-python-client/pull/85) 
-- Documentation Restructuring — [#86](https://github.com/dbpedia/databus-python-client/pull/86) 
+- **Format and Mapping Conversion Layer** — [#62](https://github.com/dbpedia/databus-python-client/pull/62), [#63](https://github.com/dbpedia/databus-python-client/pull/63), [#66](https://github.com/dbpedia/databus-python-client/pull/66)
+- **Structured Run Manifest System** — [#67](https://github.com/dbpedia/databus-python-client/pull/67)
+- **Manifest Replay and Summary** — [#81](https://github.com/dbpedia/databus-python-client/pull/81)
+- **Declarative Workflow Engine** — [#84](https://github.com/dbpedia/databus-python-client/pull/84)
+- **Workflow-Manifest Integration and Example Workflows** — [#85](https://github.com/dbpedia/databus-python-client/pull/85)
+- **Documentation Restructuring** — [#86](https://github.com/dbpedia/databus-python-client/pull/86)
+- **Final merge into `main`** — [#88](https://github.com/dbpedia/databus-python-client/pull/88)
 
 ## Challenges and What I Learned
 
@@ -68,8 +69,7 @@ Thank you to my mentors, Fabian Hofer and Marvin Hofer, for their guidance, thor
 ## Links
 
 - **Pull Requests:** [list each PR link once you have them]
+- **Final merge into `main`:** [#88](https://github.com/dbpedia/databus-python-client/pull/88)
 - **Proposal:** [link]
 - **Repository:** https://github.com/dbpedia/databus-python-client
-- **CLI Documentation:** [link to doc/cli-usage.md on main, once merged]
-- **Workflow Examples:** [link to doc/examples/workflows/, once merged]
-- **GSoC Dashboard Project Page:** [link]
+- **GSoC Dashboard Project Page:** [Dashboard](https://summerofcode.withgoogle.com/myprojects/details/kebLcDis)
