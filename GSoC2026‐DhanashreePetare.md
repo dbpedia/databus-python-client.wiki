@@ -42,7 +42,10 @@ All five milestones are complete, tested, and merged into `main` ([172 tests pas
 
 ## What's Left
 
+- **WebDAV deploy replay.** Deploy replay currently supports classic and metadata-file deploys, but not WebDAV/Nextcloud uploads, since the originally uploaded local files may no longer exist by replay time. Extending replay to handle this (for example, by re-uploading from a workflow's still-available local output) is a natural next step.
+- **A wider set of official example workflows.** The five Milestone 5 example workflows cover the core proposal use cases; a few more real-world scenarios (for example, a full CI/CD pipeline definition, not just a CI-safe workflow file) would make the workflow engine easier to adopt for new users.
 - `run_all_conversion_tests.py` (a manual integration-test script under `tests/manual/`) has a CLI end-to-end verification section that is intentionally run manually against live Databus data rather than automated, since it exercises real network downloads; this remains a manual step by design, not an oversight.
+- **Community feedback.** Now that this is part of the released client, real usage from the DBpedia community may surface edge cases or feature requests the original proposal didn't anticipate.
 
 ## What Code Got Merged Upstream
 
@@ -68,6 +71,6 @@ Thank you to my mentors, Fabian Hofer and Marvin Hofer, for their guidance, thor
 
 ## Links
 
-- **Project Board :** [DatabusPythonClient_GSoC26](https://github.com/users/DhanashreePetare/projects/2)
+- **Project Board:** [DatabusPythonClient_GSoC26](https://github.com/users/DhanashreePetare/projects/2)
 - **Final merge into `main`:** [#88](https://github.com/dbpedia/databus-python-client/pull/88)
 - **Proposal:** [Project Proposal](https://github.com/dbpedia/databus-python-client/blob/main/doc/gsoc-2026/proposal_DhanashreePetare.pdf)
