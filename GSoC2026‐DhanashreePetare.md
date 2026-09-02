@@ -42,10 +42,7 @@ All five milestones are complete, tested, and merged into `main` ([172 tests pas
 
 ## What's Left
 
-- **WebDAV deploy replay.** Deploy replay currently supports classic and metadata-file deploys, but not WebDAV/Nextcloud uploads, since the originally uploaded local files may no longer exist by replay time. Extending replay to handle this (for example, by re-uploading from a workflow's still-available local output) is a natural next step.
-- **A wider set of official example workflows.** The five Milestone 5 example workflows cover the core proposal use cases; a few more real-world scenarios (for example, a full CI/CD pipeline definition, not just a CI-safe workflow file) would make the workflow engine easier to adopt for new users.
-- `run_all_conversion_tests.py` (a manual integration-test script under `tests/manual/`) has a CLI end-to-end verification section that is intentionally run manually against live Databus data rather than automated, since it exercises real network downloads; this remains a manual step by design, not an oversight.
-- **Community feedback.** Now that this is part of the released client, real usage from the DBpedia community may surface edge cases or feature requests the original proposal didn't anticipate.
+**Community feedback.** Now that this is part of the released client, real test now is usage, once DBpedia users start relying on format conversion, manifests, replay, and workflows in their own day-to-day pipelines, real usage will likely surface edge cases, missing options, or feature requests that weren't visible during development and testing. I plan to address those if anything comes up.
 
 ## What Code Got Merged Upstream
 
@@ -67,10 +64,11 @@ One specific bug stood out: a workflow that downloaded data, deployed it, then d
 
 I also learned the value of getting design decisions confirmed explicitly before implementing them, rather than guessing at intent — several points in the project (deploy-replay behavior, delete-replay safety defaults, how a workflow step should handle locally-modified files) turned out to have real tradeoffs that needed a deliberate decision and not an assumption.
 
-Thank you to my mentors, Fabian Hofer and Marvin Hofer, for their guidance, thorough code reviews, and patience throughout this project.
+Thank you to my mentors, Fabian Hofer and Marvin Hofer, for their guidance, and patience throughout this project. 
 
 ## Links
 
+- **GSoC Dashboard:** [Project Page](https://summerofcode.withgoogle.com/programs/2026/projects/kebLcDis)
 - **Project Board:** [DatabusPythonClient_GSoC26](https://github.com/users/DhanashreePetare/projects/2)
 - **Final merge into `main`:** [#88](https://github.com/dbpedia/databus-python-client/pull/88)
 - **Proposal:** [Project Proposal](https://github.com/dbpedia/databus-python-client/blob/main/doc/gsoc-2026/proposal_DhanashreePetare.pdf)
